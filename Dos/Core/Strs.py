@@ -1,0 +1,1 @@
+welcomeMsg = 'Welcome to DevDos!\n Type \'help\' to print out the help'
